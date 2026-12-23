@@ -2,7 +2,7 @@
 
 An interactive, executive-level Data Analytics dashboard built with **Python, Pandas, NumPy, Plotly, and Streamlit** to quantify financial losses, SLA penalty exposure, and Mean Time to Recovery (MTTR) optimization across **1,200 simulated enterprise cloud incidents**.
 
-🔗 **Live Dashboard:** [Add your Streamlit Cloud URL here]  
+🔗 **Live Dashboard:** https://azure-outage-loss-recovery-analytics-ucz9zozft5ch3japk2hnz8.streamlit.app 
 💻 **GitHub Repository:** `https://github.com/asthadewangan82/Azure-Outage-Loss-Recovery-Analytics`
 
 ---
